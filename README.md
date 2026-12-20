@@ -4,7 +4,7 @@ Real-time IoT device monitoring, anomaly detection, and incident response — bu
 
 ## Status
 
-Open source as of December 2026, actively developed by Teevexa. Authentication,
+Open source as of December 2026, actively developed by Benjamin Baya. Authentication,
 device/incident management, telemetry ingestion and scoring, analytics,
 reports, CVE intelligence, alert routing, and system settings are all real and
 wired to live data — no mock/placeholder data remains. Anomaly detection
@@ -58,7 +58,7 @@ Native Slack/PagerDuty/Opsgenie alert routing and webhook delivery are real. Ema
 ## Local Development
 
 ```sh
-git clone git@github.com:teevexa/iot-custodian.git
+git clone git@github.com:b3njaminbaya/iot-custodian.git
 cd iot-custodian
 npm install
 cp .env.example .env   # fill in your Supabase project values
@@ -113,27 +113,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow, and
 security issue? See [SECURITY.md](SECURITY.md) rather than opening a public
 issue.
 
-## Commercial deployment and support
-
-Teevexa offers production deployment, hardening, and ongoing support for
-organisations that want IoT Custodian running against a real device fleet
-without doing the operational work themselves — see
-[teevexa.com/iot-custodian](https://www.teevexa.com/iot-custodian) or email
-hello@teevexa.com.
-
 ## License
 
 MIT — see [LICENSE](LICENSE). Free to use, modify, and self-host, commercially
 or otherwise, with attribution.
 
-## Also from Teevexa
-
-IoT Custodian is one of several open-source tools Teevexa builds and maintains. Also check out:
-- [TeeDesk](https://github.com/teevexa/teedesk) — self-hostable AI customer support platform with a local-LLM pipeline
-- [CyberGuard AI](https://github.com/teevexa/cyberguard-ai) — AI-enhanced threat detection for teams too small for an enterprise SIEM
-
-See the full list at [teevexa.com/open-source](https://www.teevexa.com/open-source).
-
 ## Contact
 
-Benjamin Baya — hello@teevexa.com
+Benjamin Baya — b3njaminbaya@gmail.com

@@ -1,7 +1,7 @@
 # Contributing to IoT Custodian
 
 Thanks for considering a contribution. This project is maintained by
-[Teevexa Ltd](https://www.teevexa.com). A few things that'll make the
+[Benjamin Baya](https://benjaminbaya.com). A few things that'll make the
 process smoother for both of us.
 
 ## Before you start
@@ -40,7 +40,7 @@ See the [Local Development](README.md#local-development) section of the
 README. Short version:
 
 ```bash
-git clone git@github.com:teevexa/iot-custodian.git
+git clone git@github.com:b3njaminbaya/iot-custodian.git
 cd iot-custodian
 npm install
 cp .env.example .env   # fill in your Supabase project values
@@ -71,9 +71,9 @@ to run yet (see above).
   doesn't exist yet.
 - Anything touching device authentication, RLS policies, or multi-tenant
   data scoping gets extra scrutiny and may take longer to review — that's
-  not personal, it's the nature of the subsystem. This project (like two
-  other Teevexa open-source projects) has previously had to find and fix
-  real cross-tenant bugs, so we take this category seriously.
+  not personal, it's the nature of the subsystem. This project has
+  previously had to find and fix real cross-tenant bugs, so we take this
+  category seriously.
 - We will not add support for a specific IoT wire protocol (MQTT, CoAP,
   Zigbee, Bluetooth, LoRa, Modbus) or a remote device command channel
   without a prior issue discussing the security implications — these are

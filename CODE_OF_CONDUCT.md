@@ -52,7 +52,7 @@ is officially representing the community in public spaces.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the maintainers at **hello@teevexa.com**. All complaints will be
+reported to the maintainers at **b3njaminbaya@gmail.com**. All complaints will be
 reviewed and investigated promptly and fairly. All maintainers are obligated
 to respect the privacy and security of the reporter of any incident.
 
