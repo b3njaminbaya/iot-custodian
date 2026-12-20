@@ -6,7 +6,7 @@ please report privately rather than opening a public issue.
 
 ## Reporting a vulnerability
 
-Email **teevexa@gmail.com** with:
+Email **hello@teevexa.com** with:
 
 - A description of the vulnerability and its potential impact
 - Steps to reproduce it (a minimal repro is enormously helpful)

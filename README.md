@@ -126,6 +126,14 @@ hello@teevexa.com.
 MIT — see [LICENSE](LICENSE). Free to use, modify, and self-host, commercially
 or otherwise, with attribution.
 
+## Also from Teevexa
+
+IoT Custodian is one of several open-source tools Teevexa builds and maintains. Also check out:
+- [TeeDesk](https://github.com/teevexa/teedesk) — self-hostable AI customer support platform with a local-LLM pipeline
+- [CyberGuard AI](https://github.com/teevexa/cyberguard-ai) — AI-enhanced threat detection for teams too small for an enterprise SIEM
+
+See the full list at [teevexa.com/open-source](https://www.teevexa.com/open-source).
+
 ## Contact
 
-Benjamin Baya — teevexa@gmail.com
+Benjamin Baya — hello@teevexa.com
